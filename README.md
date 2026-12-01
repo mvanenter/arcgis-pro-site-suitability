@@ -4,6 +4,8 @@ Parameterised ArcPy script tool for multi-criteria site suitability analysis in 
 
 Supports automatic reclassification, weighted sum, environment control from an Area of Interest, and full run logging.
 
+[View the Wake Riparian Poster (PDF)](images/Wake_Riparian_Poster_A0.pdf)
+
 ## Features
 
 - Accepts any number of input criterion rasters + matching weights
